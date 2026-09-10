@@ -1,16 +1,13 @@
-## Hi there 👋
+*I stopped waiting for the obvious path to become mine.*
 
-<!--
-**S4LIN3/S4LIN3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Instead, I started treating **curiosity as a compass, failure as tuition, and every unexpected detour as potential leverage.** The goal was never to predict where things would lead, but to keep moving toward places where interesting things could happen.
 
-Here are some ideas to get you started:
+*Over time, the detours became the strategy.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Build something. Break something. Learn something.** Follow the thread that refuses to disappear. Repeat.
+
+The hardest part of making your own life isn't discovering the perfect direction. It's **keeping enough of yourself intact to recognize your own direction** when everyone else is offering you theirs.
+
+*Protect your attention. Protect your curiosity.* Protect the part of your mind that still asks, **“What if I tried it differently?”**
+
+Eventually, enough small decisions compound into a life that looks **nothing like the default.**
